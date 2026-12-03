@@ -79,13 +79,11 @@
   </tr>
   <tr>
     <td width="50%" valign="top" align="right" dir="rtl">
-      <h3>مصمم طباعة عروض الفجر</h3>
-      <p>أداة ويب عربية لإنشاء وطباعة لافتات العروض والأسعار.</p>
-      <a href="https://github.com/gbrw/faa_print">عرض المشروع على GitHub ←</a><br/><br/>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-    </td>
+<h3>فاحص أسعار الفجر للموبايل</h3>
+<p>تطبيق مناسب للهواتف لفحص أسعار المواد عبر الشبكة المحلية، مرتبط بقاعدة بيانات المتجر. مشروع داخلي؛ الشفرة غير منشورة.</p>
+<img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="ASP.NET Core" />
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&amp;logo=microsoftsqlserver&amp;logoColor=white" alt="SQL Server" />
+</td>
   </tr>
 </table>
 
@@ -120,6 +118,64 @@
 </table>
 </details>
 
+### لقطات من نظام عرض الأسعار
+
+<div align="center">
+  <img src="./assets/cv/local-price-display.png" width="100%" alt="معاينة منقّحة لنظام عرض الأسعار المحلي" />
+</div>
+
+<img src="./assets/cv/ar/contact.svg" width="100%" alt="التواصل" />
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/g3t">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:gaithalrawi99@gmail.com">البريد الإلكتروني</a> &nbsp;·&nbsp;
+  <a href="https://github.com/gbrw">GitHub</a>
+</div><details>
+  <summary>مشاريع إضافية ودراسات حالة داخلية</summary>
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="right" dir="rtl">
+      <h3>مصمم طباعة عروض الفجر</h3>
+      <p>أداة ويب عربية لإنشاء وطباعة لافتات العروض والأسعار.</p>
+      <a href="https://github.com/gbrw/faa_print">عرض المشروع على GitHub ←</a><br/><br/>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+    </td>
+    <td width="50%" valign="top" align="right" dir="rtl">
+      <h3>استعلام بطاقات الأنبار الصحية</h3>
+      <p>واجهة للبحث في بيانات البطاقات الصحية المنشورة وطباعة النتائج.</p>
+      <a href="https://github.com/gbrw/anbar-health-card-inquiry">عرض المشروع على GitHub ←</a><br/><br/>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="right" dir="rtl">
+      <h3>مواقيت الصلاة في العراق</h3>
+      <p>تطبيق ويب عربي قابل للتثبيت يعرض مواقيت الصلاة في العراق.</p>
+      <a href="https://github.com/gbrw/prayer-time-app">عرض المشروع على GitHub ←</a><br/><br/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA" />
+    </td>
+    <td width="50%" valign="top" align="right" dir="rtl">
+      <h3>تحدي كرة القدم</h3>
+      <p>لعبة أسئلة كرة قدم عربية بين لاعبين مع مزامنة فورية.</p>
+      <a href="https://github.com/gbrw/fbChallange">عرض المشروع على GitHub ←</a><br/><br/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="right" dir="rtl">
+<h3>الفجر HR — الموارد البشرية والحضور</h3>
+<p>تطبيق ويب تقدمي عربي لإدارة شؤون الموظفين والحضور، مع صلاحيات حسب الدور ولوحة متابعة مباشرة. مشروع داخلي؛ الشفرة غير منشورة.</p>
+<img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="ASP.NET Core" />
+<img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&amp;logo=pwa&amp;logoColor=white" alt="PWA" />
+</td>
+  </tr>
+</table>
+</details>
 ### لقطات من نظام عرض الأسعار
 
 <div align="center">
