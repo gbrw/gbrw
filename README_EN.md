@@ -4,8 +4,6 @@
   <strong>English</strong> &nbsp;·&nbsp; <a href="./README.md">العربية</a>
 </div>
 
-## Profile Summary
-
 <img src="./assets/cv/about.svg" width="100%" alt="Profile summary section banner" />
 
 Computer Science graduate from the University of Anbar and Full-Stack Developer. I build practical digital products, from user interfaces to database integrations, with a focus on Arabic-first experiences and solutions for real-world needs.
@@ -42,13 +40,9 @@ Computer Science graduate from the University of Anbar and Full-Stack Developer.
 </table>
 
 
-## Education
-
 <img src="./assets/cv/education.svg" width="100%" alt="Education section banner" />
 
 **Computer Science Graduate** · University of Anbar · 2026
-
-## Technical skills
 
 <img src="./assets/cv/skills.svg" width="100%" alt="Technical skills section banner" />
 
@@ -69,8 +63,6 @@ Computer Science graduate from the University of Anbar and Full-Stack Developer.
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </div>
-
-## Selected projects
 
 <img src="./assets/cv/projects.svg" width="100%" alt="Selected projects section banner" />
 
@@ -139,8 +131,6 @@ Computer Science graduate from the University of Anbar and Full-Stack Developer.
 <div align="center">
   <img src="./assets/cv/local-price-display.png" width="100%" alt="Sanitized local price display system preview" />
 </div>
-
-## Contact
 
 <img src="./assets/cv/contact.svg" width="100%" alt="Contact section banner" />
 

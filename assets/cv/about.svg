@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="100" viewBox="0 0 1100 100" role="img" aria-label="PROFILE SUMMARY">
-  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#102139"/><stop offset="1" stop-color="#145c63"/></linearGradient><linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ffd166"/><stop offset="1" stop-color="#5ae0c1"/></linearGradient></defs>
-  <rect width="1100" height="100" rx="16" fill="url(#bg)"/>
-  <rect x="0" y="0" width="8" height="100" rx="4" fill="url(#acc)"/>
-  <circle cx="57" cy="50" r="28" fill="#ffffff" fill-opacity=".09" stroke="#5ae0c1" stroke-opacity=".65"/>
-  <path d="M26 18a9 9 0 1 0 0 18 9 9 0 0 0 0-18ZM10 58c1-11 7-16 16-16s15 5 16 16H10Z" transform="translate(31 23)" fill="none" stroke="#ffd166" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="105" y="59" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" letter-spacing="2">PROFILE SUMMARY</text>
-  <text x="1050" y="59" text-anchor="end" fill="#8ce6d4" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="2">01 / 06</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="86" viewBox="0 0 1100 86" role="img" aria-label="Profile Summary"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#102139"/><stop offset="1" stop-color="#145c63"/></linearGradient><linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ffd166"/><stop offset="1" stop-color="#5ae0c1"/></linearGradient></defs><rect width="1100" height="86" rx="16" fill="url(#bg)"/><rect width="7" height="86" rx="4" fill="url(#acc)"/><circle cx="50" cy="43" r="27" fill="#fff" fill-opacity=".08" stroke="#5ae0c1" stroke-opacity=".7"/><path d="M50 16a10 10 0 1 0 0 20 10 10 0 0 0 0-20M32 62c1-14 7-20 18-20s17 6 18 20H32Z" fill="none" stroke="#ffd166" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="1055" y="55" text-anchor="end" fill="#fff" font-family="Arial,sans-serif" font-size="27" font-weight="700">Profile Summary</text></svg>

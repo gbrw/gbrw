@@ -1,22 +1,16 @@
-<div dir="rtl" align="right">
-  <h1>غيث الراوي</h1>
-  <p><strong>مطور ويب وتطبيقات · Full-Stack Developer</strong></p>
-  <p>خريج علوم الحاسوب من جامعة الأنبار · الرمادي، العراق</p>
-</div>
-
 <div align="center">
   <img src="./profile-banner-ar.svg" width="100%" alt="بانر شخصي بألوان كحلية وفيروزية" />
   <br/>
   <strong>العربية</strong> &nbsp;·&nbsp; <a href="./README_EN.md">English</a>
 </div>
 
-## 👤 الملف الشخصي
+<img src="./assets/cv/ar/about.svg" width="100%" alt="الملف الشخصي" />
 
 <p dir="rtl" align="right">خريج علوم الحاسوب من جامعة الأنبار ومطور ويب وتطبيقات. أعمل على بناء منتجات رقمية عملية، من واجهات المستخدم إلى تكامل قواعد البيانات، مع اهتمام خاص بتجربة الاستخدام العربية والحلول التي تخدم احتياجات واقعية.</p>
 
 <p dir="rtl" align="right"><strong>مجالات الاهتمام:</strong> تطوير الويب والموبايل · قواعد البيانات · تصميم المنتجات الرقمية · الحلول المحلية العملية</p>
 
-## 💼 الخبرة والمهارات التطبيقية
+<img src="./assets/cv/ar/experience.svg" width="100%" alt="الخبرة والمهارات التطبيقية" />
 
 <table>
   <tr>
@@ -40,11 +34,11 @@
 </table>
 
 
-## 🎓 التعليم
+<img src="./assets/cv/ar/education.svg" width="100%" alt="التعليم" />
 
 <p dir="rtl" align="right"><strong>علوم الحاسوب</strong> · جامعة الأنبار · خريج 2026</p>
 
-## 🧰 المهارات التقنية
+<img src="./assets/cv/ar/skills.svg" width="100%" alt="المهارات التقنية" />
 
 <div align="center">
   <h3>لغات البرمجة</h3>
@@ -64,7 +58,7 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </div>
 
-## 🚀 المشاريع البارزة
+<img src="./assets/cv/ar/projects.svg" width="100%" alt="المشاريع البارزة" />
 
 <table>
   <tr>
@@ -126,7 +120,7 @@
   <img src="./assets/cv/local-price-display.png" width="100%" alt="معاينة منقّحة لنظام عرض الأسعار المحلي" />
 </div>
 
-## 📬 التواصل
+<img src="./assets/cv/ar/contact.svg" width="100%" alt="التواصل" />
 
 <div align="center">
   <a href="https://www.linkedin.com/in/g3t">LinkedIn</a> &nbsp;·&nbsp;
