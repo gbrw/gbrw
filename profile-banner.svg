@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Ghaith Alrawi — Software Developer</title>
+  <desc id="desc">A navy and violet developer profile banner with abstract code and geometric shapes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101a3a"/>
+      <stop offset="0.55" stop-color="#243a73"/>
+      <stop offset="1" stop-color="#563a9e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58d6ff"/>
+      <stop offset="1" stop-color="#a98bff"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="340" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="28" fill="url(#grid)"/>
+  <circle cx="1000" cy="90" r="180" fill="#8d73ff" opacity=".15"/>
+  <circle cx="1085" cy="285" r="125" fill="#4fd1ff" opacity=".12"/>
+  <path d="M855 56h250a18 18 0 0 1 18 18v192a18 18 0 0 1-18 18H855a18 18 0 0 1-18-18V74a18 18 0 0 1 18-18Z" fill="#101a3a" fill-opacity=".54" stroke="#ffffff" stroke-opacity=".22"/>
+  <circle cx="861" cy="81" r="5" fill="#ff7185"/><circle cx="880" cy="81" r="5" fill="#ffd166"/><circle cx="899" cy="81" r="5" fill="#68e0b2"/>
+  <path d="m900 135-28 25 28 25M1021 135l28 25-28 25M981 122l-30 76" fill="none" stroke="url(#accent)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="80" y="74" width="8" height="182" rx="4" fill="url(#accent)"/>
+  <text x="120" y="155" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700">Ghaith Alrawi</text>
+  <text x="122" y="204" fill="#c7d5ff" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="2">SOFTWARE DEVELOPER</text>
+  <rect x="120" y="230" width="342" height="2" fill="url(#accent)" opacity=".9"/>
+  <text x="122" y="270" fill="#e5ebff" font-family="Arial, Helvetica, sans-serif" font-size="19">Web · Mobile · Arabic-first applications</text>
+</svg>
