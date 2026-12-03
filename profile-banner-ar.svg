@@ -11,11 +11,5 @@
   <circle cx="190" cy="180" r="143" fill="none" stroke="#5ae0c1" stroke-opacity=".17" stroke-width="2"/>
   <circle cx="190" cy="180" r="111" fill="none" stroke="#ffd166" stroke-opacity=".34" stroke-width="2"/>
   <circle cx="190" cy="180" r="78" fill="#0b1528" fill-opacity=".55" stroke="#ffffff" stroke-opacity=".22"/>
-  <text x="190" y="201" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="58" font-weight="700">GA</text>
   <rect x="420" y="72" width="7" height="212" rx="4" fill="url(#gold)"/>
-  <text x="1115" y="145" text-anchor="end" direction="rtl" unicode-bidi="plaintext" fill="#ffffff" font-family="Arial, Tahoma, sans-serif" font-size="56" font-weight="700">غيث الراوي</text>
-  <text x="1115" y="198" text-anchor="end" direction="rtl" unicode-bidi="plaintext" fill="#74e2cf" font-family="Arial, Tahoma, sans-serif" font-size="25" font-weight="700">مطور برمجيات</text>
-  <text x="1115" y="239" text-anchor="end" direction="rtl" unicode-bidi="plaintext" fill="#e4eef5" font-family="Arial, Tahoma, sans-serif" font-size="21">ويب · موبايل · منتجات رقمية عملية</text>
-  <rect x="805" y="264" width="310" height="3" rx="2" fill="url(#gold)"/>
-  <text x="1115" y="302" text-anchor="end" direction="rtl" unicode-bidi="plaintext" fill="#b6c8d5" font-family="Arial, Tahoma, sans-serif" font-size="18">خريج علوم الحاسوب · جامعة الأنبار</text>
 </svg>
