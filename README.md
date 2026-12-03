@@ -92,6 +92,18 @@ Computer Science graduate from the University of Anbar, currently preparing appl
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
     </td>
     <td width="50%" valign="top">
+      <h3>Local Digital Price Display System</h3>
+      <p>Offline-ready price displays on Raspberry Pi, connected to the store’s existing product database. A PHP/MySQL dashboard manages items, categories, and prices for portrait or landscape screens.</p>
+      <a href="https://www.linkedin.com/posts/g3t_raspberrypi-raspberrypizero2w-php-ugcPost-7487150571368542208-z1if/"><img src="https://img.shields.io/badge/VIEW_PROJECT_POST-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="View project post on LinkedIn" /></a>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <img src="https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
+      <img src="https://img.shields.io/badge/DietPi%20%7C%20Linux-0B3D2E?style=flat-square&logo=linux&logoColor=white" alt="DietPi and Linux" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>Al-Fajr Offer Print Designer</h3>
       <p>Arabic RTL web app for creating and printing store offers and price labels.</p>
       <a href="https://github.com/gbrw/faa_print"><img src="https://img.shields.io/badge/VIEW_PROJECT-176B72?style=for-the-badge&logo=github&logoColor=white" alt="View project" /></a>
