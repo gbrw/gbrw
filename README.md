@@ -139,6 +139,12 @@
   </tr>
 </table>
 
+### صور من النظام
+
+<div align="center">
+  <img src="./assets/cv/local-price-display.png" width="100%" alt="معاينة منقّحة لنظام عرض الأسعار المحلي" />
+</div>
+
 ### التواصل
 
 <img src="./assets/cv/contact.svg" width="100%" alt="بانر التواصل" />
@@ -288,6 +294,12 @@ Computer Science graduate from the University of Anbar, currently preparing appl
     </td>
   </tr>
 </table>
+
+## Local price display preview
+
+<div align="center">
+  <img src="./assets/cv/local-price-display.png" width="100%" alt="Sanitized local price display system preview" />
+</div>
 
 ## Contact
 
