@@ -1,64 +1,38 @@
 # Ghaith Alrawi
 
-🎓 Computer Science Student  
-📍 University of Anbar — Class of 2026  
-📧 gaithalrawi99@gmail.com  
-🔗 [LinkedIn](https://www.linkedin.com/in/g3t) | [GitHub](https://github.com/gbrw)
+Computer Science · University of Anbar · Class of 2026  
+Building practical web, desktop, and mobile applications with a focus on Arabic-first experiences.
 
----
+[LinkedIn](https://www.linkedin.com/in/g3t) · [Email](mailto:gaithalrawi99@gmail.com) · [GitHub](https://github.com/gbrw)
 
-## 🧠 About Me
+## About
 
-I'm a final-year computer science student with a passion for real-world problem solving and clean code architecture.  
-Currently focused on building desktop and mobile applications, with strong interest in system design and data-driven solutions.
+I enjoy turning real-world needs into useful software, from community information tools to everyday business applications. My current interests include full-stack development, mobile apps, databases, and system design.
 
-- 🧩 Interested in: Full-Stack Development · Mobile Apps · Databases  
-- 📚 Building: Healthcare & Utility Applications  
-- 🤝 Seeking: Internships & Entry-Level Software Engineering Roles
+## Featured projects
 
----
+| Project | What it does |
+| --- | --- |
+| [Al-Fajr Offer Print Designer](https://github.com/gbrw/faa_print) | Arabic RTL web tool for designing and printing store offers and price labels. |
+| [Iraq Prayer Times](https://github.com/gbrw/prayer-time-app) | Arabic responsive PWA for prayer times in Iraq. |
+| [Anbar Health Card Inquiry](https://github.com/gbrw/anbar-health-card-inquiry) | Search interface for published health-card information in Anbar, with printable results. |
+| [Blood Bank Management System](https://github.com/gbrw) | C# and SQL Server project for donor records, requests, inventory, and reports. |
+| [Blood Bank Android App](https://github.com/gbrw) | Java and Firebase app for donor registration, blood requests, and finding nearby donors. |
 
-## 🛠️ Tech Stack
+## Tools and technologies
 
-**Languages**  
-`C++` • `C#` • `Java` • `Python` • `SQL` • `MATLAB`
+**Languages:** C++, C#, Java, Python, SQL, MATLAB  
+**Frameworks and platforms:** .NET, Android, Unity, Firebase, Next.js  
+**Databases:** SQL Server, SQLite  
+**Tools:** Visual Studio, Android Studio, Git, Cisco Packet Tracer
 
-**Frameworks & Tools**  
-`Visual Studio` • `Unity` • `Android Studio` • `Firebase` • `Git`
-
-**Databases**  
-`SQL Server` • `SQLite`
-
-**Networking & Productivity**  
-`Cisco Packet Tracer` • `Microsoft Office`
-
----
-
-## 🚀 Featured Projects
-
-### 💉 Blood Bank Management System
-A C# Windows Forms application with SQL Server integration.  
-Manages donor data, blood requests, inventory control, and generates printable reports.
-
-### 📱 Blood Bank Android Application  
-Developed with Java & Firebase — allows users to register as donors, request blood, and locate nearby donors via map integration.
-
----
-
-## 📈 GitHub Stats
+## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gbrw&show_icons=true&theme=tokyonight" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gbrw&layout=compact&theme=tokyonight" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=gbrw&show_icons=true&theme=tokyonight&hide_border=true" height="160" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gbrw&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Most used languages" />
 </p>
 
 ---
 
-## 📬 Contact
-
-- 📧 Email: [gaithalrawi99@gmail.com](mailto:gaithalrawi99@gmail.com)  
-- 💼 LinkedIn: [linkedin.com/in/g3t](https://www.linkedin.com/in/g3t)
-
----
-
-<sub align="center">Passionate about building. Always learning. Open to opportunity.</sub>
+Open to connecting about software projects, practical applications, and early-career opportunities.
