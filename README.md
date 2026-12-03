@@ -50,7 +50,9 @@ Computer Science graduate from the University of Anbar, currently preparing appl
 
 <img src="./assets/cv/education.svg" width="100%" alt="Education section banner" />
 
-**Computer Science Graduate** · University of Anbar · 2026\n\n**Current focus:** Applying for postgraduate studies
+**Computer Science Graduate** · University of Anbar · 2026
+
+**Current focus:** Applying for postgraduate studies
 
 ## Technical skills
 
