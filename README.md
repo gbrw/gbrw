@@ -81,6 +81,15 @@ Computer Science graduate from the University of Anbar, currently preparing appl
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>Masar · Academic Management Platform</h3>
+      <p>Arabic-first platform for student records, attendance, grading, reports, and offline workflows.</p>
+      <a href="https://github.com/gbrw/teacherpro"><img src="https://img.shields.io/badge/VIEW_PROJECT-176B72?style=for-the-badge&logo=github&logoColor=white" alt="View Masar project" /></a>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+    </td>
+    <td width="50%" valign="top">
       <h3>Al-Fajr Offer Print Designer</h3>
       <p>Arabic RTL web app for creating and printing store offers and price labels.</p>
       <a href="https://github.com/gbrw/faa_print"><img src="https://img.shields.io/badge/VIEW_PROJECT-176B72?style=for-the-badge&logo=github&logoColor=white" alt="View project" /></a>
