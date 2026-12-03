@@ -8,7 +8,7 @@
 
 <img src="./assets/cv/about.svg" width="100%" alt="Profile summary section banner" />
 
-Computer Science graduate from the University of Anbar with experience across software development, business technology, digital media, and teaching. I build practical web and mobile tools with a focus on clear design and Arabic-first user experiences.
+Computer Science graduate from the University of Anbar and Full-Stack Developer. I build practical digital products, from user interfaces to database integrations, with a focus on Arabic-first experiences and solutions for real-world needs.
 
 <div align="center">
   <img src="https://img.shields.io/badge/FOCUS-Web%20%26%20Mobile-176B72?style=flat-square&logo=googlechrome&logoColor=white" alt="Web and mobile" />
