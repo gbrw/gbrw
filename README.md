@@ -3,7 +3,7 @@
   <br/>
   <a href="#profile-summary"><img src="https://img.shields.io/badge/PROFILE-Overview-145C63?style=for-the-badge" alt="Profile" /></a>
   <a href="#experience"><img src="https://img.shields.io/badge/EXPERIENCE-Work-176B72?style=for-the-badge" alt="Experience" /></a>
-  <a href="#education"><img src="https://img.shields.io/badge/EDUCATION-Study-1F7780?style=for-the-badge" alt="Education" /></a>
+  <a href="#education"><img src="https://img.shields.io/badge/EDUCATION-Graduate%20Studies-1F7780?style=for-the-badge" alt="Education" /></a>
   <a href="#technical-skills"><img src="https://img.shields.io/badge/SKILLS-Toolkit-275B8E?style=for-the-badge" alt="Skills" /></a>
   <a href="#selected-projects"><img src="https://img.shields.io/badge/PROJECTS-Portfolio-4D5793?style=for-the-badge" alt="Projects" /></a>
   <a href="#contact"><img src="https://img.shields.io/badge/CONTACT-Connect-AE6D35?style=for-the-badge" alt="Contact" /></a>
@@ -13,7 +13,7 @@
 
 <img src="./assets/cv/about.svg" width="100%" alt="Profile summary section banner" />
 
-Computer Science student at the University of Anbar with hands-on experience across software development, business technology, digital media, and teaching. I build practical web and mobile tools that simplify everyday tasks, with a focus on clear design and Arabic-first user experiences.
+Computer Science graduate from the University of Anbar, currently preparing applications for postgraduate study. My experience spans software development, business technology, digital media, and teaching. I build practical web and mobile tools with a focus on clear design and Arabic-first user experiences.
 
 <div align="center">
   <img src="https://img.shields.io/badge/FOCUS-Web%20%26%20Mobile-176B72?style=flat-square&logo=googlechrome&logoColor=white" alt="Web and mobile" />
@@ -50,7 +50,7 @@ Computer Science student at the University of Anbar with hands-on experience acr
 
 <img src="./assets/cv/education.svg" width="100%" alt="Education section banner" />
 
-**Computer Science** · University of Anbar · Class of 2026
+**Computer Science Graduate** · University of Anbar · 2026\n\n**Current focus:** Applying for postgraduate studies
 
 ## Technical skills
 
@@ -128,5 +128,5 @@ Computer Science student at the University of Anbar with hands-on experience acr
 </div>
 
 <div align="center">
-  <sub>Ghaith Alrawi · Computer Science · University of Anbar</sub>
+  <sub>Ghaith Alrawi · Computer Science Graduate · University of Anbar · Preparing for postgraduate study</sub>
 </div>
