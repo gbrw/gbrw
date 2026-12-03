@@ -16,30 +16,31 @@ Computer Science graduate from the University of Anbar and Full-Stack Developer.
   <img src="https://img.shields.io/badge/APPROACH-Practical%20%26%20User--Focused-AE6D35?style=flat-square&logo=target&logoColor=white" alt="Practical user-focused approach" />
 </div>
 
-## Experience
+## Applied Skills
 
-<img src="./assets/cv/experience.svg" width="100%" alt="Experience section banner" />
+<img src="./assets/cv/experience.svg" width="100%" alt="Applied skills section banner" />
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Media, Design &amp; Technology</h3>
-      <strong>Al-Fajr Hypermarket · Ramadi, Iraq</strong>
+      <h3>Software &amp; Web Development</h3>
       <ul>
-        <li>Create promotional content and in-store signage for retail campaigns.</li>
-        <li>Build practical digital tools for pricing and day-to-day workflows.</li>
+        <li>Programming fundamentals, problem solving, and application development.</li>
+        <li>Responsive websites and clear interfaces using HTML, CSS, and JavaScript.</li>
+        <li>Web and mobile products connected to databases.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>Islamic Studies Teacher</h3>
-      <strong>Sumer Primary School for Boys · Iraq</strong>
+      <h3>Design &amp; Data</h3>
       <ul>
-        <li>Teaching experience in a primary-school setting.</li>
-        <li>Developed communication and lesson-delivery skills.</li>
+        <li>Digital content and visual material for campaigns and platforms.</li>
+        <li>Relational database management and SQL queries.</li>
+        <li>Documents, reports, and presentation materials.</li>
       </ul>
     </td>
   </tr>
 </table>
+
 
 ## Education
 
