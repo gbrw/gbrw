@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./profile-banner.svg" width="100%" alt="Ghaith Alrawi — Software Developer" />
   <br/>
-  <strong>English</strong> &nbsp;·&nbsp; <a href="./README.md">العربية</a>
+  <strong>English</strong> &nbsp;·&nbsp; <a href="./README.md">العربية</a><br/><a href="https://github.com/gbrw/My-Website/raw/refs/heads/main/Ghaith_Alrawi_CV.pdf">Download CV (PDF)</a>
 </div>
 
 <img src="./assets/cv/about.svg" width="100%" alt="Profile summary section banner" />
@@ -91,6 +91,14 @@ I build practical web and mobile solutions connected to databases, with clear in
       <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
     </td>
+  </tr>
+</table>
+
+<details>
+  <summary>More Projects</summary>
+
+<table>
+  <tr>
     <td width="50%" valign="top">
       <h3>Anbar Health Card Inquiry</h3>
       <p>Search and print interface for published health-card information in Anbar.</p>
@@ -98,8 +106,6 @@ I build practical web and mobile solutions connected to databases, with clear in
       <br/><br/>
       <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>Iraq Prayer Times</h3>
       <p>Arabic, installable web app for prayer times across Iraq.</p>
@@ -108,6 +114,8 @@ I build practical web and mobile solutions connected to databases, with clear in
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
       <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>Football Challenge</h3>
       <p>Real-time, two-player Arabic football quiz game.</p>
@@ -118,6 +126,7 @@ I build practical web and mobile solutions connected to databases, with clear in
     </td>
   </tr>
 </table>
+</details>
 
 ## Local price display preview
 

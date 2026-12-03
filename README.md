@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./profile-banner-ar.svg" width="100%" alt="بانر شخصي بألوان كحلية وفيروزية" />
   <br/>
-  <strong>العربية</strong> &nbsp;·&nbsp; <a href="./README_EN.md">English</a>
+  <strong>العربية</strong> &nbsp;·&nbsp; <a href="./README_EN.md">English</a><br/><a href="https://github.com/gbrw/My-Website/raw/refs/heads/main/Ghaith_Alrawi_CV.pdf">تنزيل السيرة الذاتية PDF</a>
 </div>
 
 <img src="./assets/cv/ar/about.svg" width="100%" alt="الملف الشخصي" />
@@ -86,14 +86,20 @@
       <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
     </td>
+  </tr>
+</table>
+
+<details>
+  <summary>مشاريع إضافية</summary>
+
+<table>
+  <tr>
     <td width="50%" valign="top" align="right" dir="rtl">
       <h3>استعلام بطاقات الأنبار الصحية</h3>
       <p>واجهة للبحث في بيانات البطاقات الصحية المنشورة وطباعة النتائج.</p>
       <a href="https://github.com/gbrw/anbar-health-card-inquiry">عرض المشروع على GitHub ←</a><br/><br/>
       <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top" align="right" dir="rtl">
       <h3>مواقيت الصلاة في العراق</h3>
       <p>تطبيق ويب عربي قابل للتثبيت يعرض مواقيت الصلاة في العراق.</p>
@@ -101,6 +107,8 @@
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
       <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top" align="right" dir="rtl">
       <h3>تحدي كرة القدم</h3>
       <p>لعبة أسئلة كرة قدم عربية بين لاعبين مع مزامنة فورية.</p>
@@ -110,8 +118,9 @@
     </td>
   </tr>
 </table>
+</details>
 
-### معاينة نظام عرض الأسعار
+### لقطات من نظام عرض الأسعار
 
 <div align="center">
   <img src="./assets/cv/local-price-display.png" width="100%" alt="معاينة منقّحة لنظام عرض الأسعار المحلي" />
