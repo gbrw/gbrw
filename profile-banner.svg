@@ -1,30 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
   <title id="title">Ghaith Alrawi — Software Developer</title>
-  <desc id="desc">A navy and violet developer profile banner with abstract code and geometric shapes.</desc>
+  <desc id="desc">A modern portfolio and CV banner in navy, teal, and gold.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#101a3a"/>
-      <stop offset="0.55" stop-color="#243a73"/>
-      <stop offset="1" stop-color="#563a9e"/>
+      <stop offset="0" stop-color="#0b1528"/><stop offset=".58" stop-color="#12384c"/><stop offset="1" stop-color="#116b70"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#58d6ff"/>
-      <stop offset="1" stop-color="#a98bff"/>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffd166"/><stop offset="1" stop-color="#f4a261"/>
     </linearGradient>
-    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
-      <path d="M34 0H0V34" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.2" fill="#e5ffff" opacity=".13"/>
     </pattern>
   </defs>
-  <rect width="1200" height="340" rx="28" fill="url(#bg)"/>
-  <rect width="1200" height="340" rx="28" fill="url(#grid)"/>
-  <circle cx="1000" cy="90" r="180" fill="#8d73ff" opacity=".15"/>
-  <circle cx="1085" cy="285" r="125" fill="#4fd1ff" opacity=".12"/>
-  <path d="M855 56h250a18 18 0 0 1 18 18v192a18 18 0 0 1-18 18H855a18 18 0 0 1-18-18V74a18 18 0 0 1 18-18Z" fill="#101a3a" fill-opacity=".54" stroke="#ffffff" stroke-opacity=".22"/>
-  <circle cx="861" cy="81" r="5" fill="#ff7185"/><circle cx="880" cy="81" r="5" fill="#ffd166"/><circle cx="899" cy="81" r="5" fill="#68e0b2"/>
-  <path d="m900 135-28 25 28 25M1021 135l28 25-28 25M981 122l-30 76" fill="none" stroke="url(#accent)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="80" y="74" width="8" height="182" rx="4" fill="url(#accent)"/>
-  <text x="120" y="155" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700">Ghaith Alrawi</text>
-  <text x="122" y="204" fill="#c7d5ff" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="2">SOFTWARE DEVELOPER</text>
-  <rect x="120" y="230" width="342" height="2" fill="url(#accent)" opacity=".9"/>
-  <text x="122" y="270" fill="#e5ebff" font-family="Arial, Helvetica, sans-serif" font-size="19">Web · Mobile · Arabic-first applications</text>
+  <rect width="1200" height="360" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="26" fill="url(#dots)"/>
+  <path d="M720 0h480v360H850c145-104 155-206-130-360Z" fill="#5ae0c1" opacity=".08"/>
+  <circle cx="1030" cy="174" r="145" fill="none" stroke="#5ae0c1" stroke-opacity=".15" stroke-width="2"/>
+  <circle cx="1030" cy="174" r="112" fill="none" stroke="#ffd166" stroke-opacity=".35" stroke-width="2"/>
+  <circle cx="1030" cy="174" r="80" fill="#0b1528" fill-opacity=".45" stroke="#ffffff" stroke-opacity=".22"/>
+  <text x="1030" y="198" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700">GA</text>
+  <rect x="76" y="72" width="7" height="212" rx="4" fill="url(#gold)"/>
+  <text x="112" y="150" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700">Ghaith Alrawi</text>
+  <text x="115" y="198" fill="#74e2cf" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" letter-spacing="2">SOFTWARE DEVELOPER</text>
+  <text x="115" y="239" fill="#e4eef5" font-family="Arial, Helvetica, sans-serif" font-size="20">Web · Mobile · Practical digital products</text>
+  <rect x="115" y="264" width="300" height="3" rx="2" fill="url(#gold)"/>
+  <text x="115" y="302" fill="#b6c8d5" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="2">COMPUTER SCIENCE · UNIVERSITY OF ANBAR</text>
 </svg>
