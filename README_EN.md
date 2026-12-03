@@ -92,52 +92,6 @@ I build practical web and mobile solutions connected to databases, with clear in
 </table>
 
 <details>
-  <summary>More Projects</summary>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Anbar Health Card Inquiry</h3>
-      <p>Search and print interface for published health-card information in Anbar.</p>
-      <a href="https://github.com/gbrw/anbar-health-card-inquiry"><img src="https://img.shields.io/badge/VIEW_PROJECT-176B72?style=for-the-badge&logo=github&logoColor=white" alt="View project" /></a>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>Iraq Prayer Times</h3>
-      <p>Arabic, installable web app for prayer times across Iraq.</p>
-      <a href="https://github.com/gbrw/prayer-time-app"><img src="https://img.shields.io/badge/VIEW_PROJECT-176B72?style=for-the-badge&logo=github&logoColor=white" alt="View project" /></a>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Football Challenge</h3>
-      <p>Real-time, two-player Arabic football quiz game.</p>
-      <a href="https://github.com/gbrw/fbChallange"><img src="https://img.shields.io/badge/VIEW_PROJECT-176B72?style=for-the-badge&logo=github&logoColor=white" alt="View project" /></a>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
-    </td>
-  </tr>
-</table>
-</details>
-
-## Local price display preview
-
-<div align="center">
-  <img src="./assets/cv/local-price-display.png" width="100%" alt="Sanitized local price display system preview" />
-</div>
-
-<img src="./assets/cv/contact.svg" width="100%" alt="Contact section banner" />
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/g3t"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:gaithalrawi99@gmail.com"><img src="https://img.shields.io/badge/Email-Write%20to%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/gbrw"><img src="https://img.shields.io/badge/GitHub-gbrw-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
-</div><details>
   <summary>Additional Projects &amp; Internal Case Studies</summary>
 
 <table>
@@ -187,6 +141,7 @@ I build practical web and mobile solutions connected to databases, with clear in
   </tr>
 </table>
 </details>
+
 ## Local price display preview
 
 <div align="center">
