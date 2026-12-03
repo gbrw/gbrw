@@ -16,13 +16,13 @@ I enjoy turning real-world needs into useful software, from community informatio
 | [Al-Fajr Offer Print Designer](https://github.com/gbrw/faa_print) | Arabic RTL web tool for designing and printing store offers and price labels. |
 | [Iraq Prayer Times](https://github.com/gbrw/prayer-time-app) | Arabic responsive PWA for prayer times in Iraq. |
 | [Anbar Health Card Inquiry](https://github.com/gbrw/anbar-health-card-inquiry) | Search interface for published health-card information in Anbar, with printable results. |
-| [Blood Bank Management System](https://github.com/gbrw) | C# and SQL Server project for donor records, requests, inventory, and reports. |
-| [Blood Bank Android App](https://github.com/gbrw) | Java and Firebase app for donor registration, blood requests, and finding nearby donors. |
+| [Football Challenge](https://github.com/gbrw/fbChallange) | Arabic two-player browser game with real-time rooms and football questions. |
+| [X O Online](https://github.com/gbrw/TIC-TAC-TOE-WITH-AI) | Multiplayer tic-tac-toe with online play and AI difficulty levels. |
 
 ## Tools and technologies
 
 **Languages:** C++, C#, Java, Python, SQL, MATLAB  
-**Frameworks and platforms:** .NET, Android, Unity, Firebase, Next.js  
+**Frameworks and platforms:** Next.js, Android, Unity, Firebase  
 **Databases:** SQL Server, SQLite  
 **Tools:** Visual Studio, Android Studio, Git, Cisco Packet Tracer
 
