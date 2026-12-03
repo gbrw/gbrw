@@ -84,7 +84,7 @@ I build practical web and mobile solutions connected to databases, with clear in
   <tr>
     <td width="50%" valign="top">
 <h3>Al-Fajr Mobile Price Checker</h3>
-<p>Mobile-friendly app for checking product prices over the store's local network, connected to its product database. Internal project; source code is private.</p>
+<p>Mobile web app with a dark Arabic interface for checking prices over the store network. Scan a barcode with the camera or enter it manually to see product and packaging prices from the store database. Source code is private.</p>
 <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="ASP.NET Core" />
 <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&amp;logo=microsoftsqlserver&amp;logoColor=white" alt="SQL Server" />
 </td>

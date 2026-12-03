@@ -80,7 +80,7 @@
   <tr>
     <td width="50%" valign="top" align="right" dir="rtl">
 <h3>فاحص أسعار الفجر للموبايل</h3>
-<p>تطبيق مناسب للهواتف لفحص أسعار المواد عبر الشبكة المحلية، مرتبط بقاعدة بيانات المتجر. مشروع داخلي؛ الشفرة غير منشورة.</p>
+<p>تطبيق ويب بواجهة عربية داكنة لفحص الأسعار عبر شبكة المتجر. يدعم مسح الباركود بالكاميرا أو إدخاله يدويًا، ويعرض سعر المنتج وأسعار التعبئات المتاحة من قاعدة بيانات المتجر. الشفرة خاصة.</p>
 <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="ASP.NET Core" />
 <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&amp;logo=microsoftsqlserver&amp;logoColor=white" alt="SQL Server" />
 </td>
