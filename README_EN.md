@@ -6,13 +6,7 @@
 
 <img src="./assets/cv/about.svg" width="100%" alt="Profile summary section banner" />
 
-Computer Science graduate from the University of Anbar and Full-Stack Developer. I build practical digital products, from user interfaces to database integrations, with a focus on Arabic-first experiences and solutions for real-world needs.
-
-<div align="center">
-  <img src="https://img.shields.io/badge/FOCUS-Web%20%26%20Mobile-176B72?style=flat-square&logo=googlechrome&logoColor=white" alt="Web and mobile" />
-  <img src="https://img.shields.io/badge/PRODUCTS-Arabic--First-275B8E?style=flat-square&logo=readthedocs&logoColor=white" alt="Arabic-first products" />
-  <img src="https://img.shields.io/badge/APPROACH-Practical%20%26%20User--Focused-AE6D35?style=flat-square&logo=target&logoColor=white" alt="Practical user-focused approach" />
-</div>
+I build practical web and mobile solutions connected to databases, with clear interfaces designed for Arabic-first everyday use.
 
 ## Applied Skills
 
@@ -23,9 +17,8 @@ Computer Science graduate from the University of Anbar and Full-Stack Developer.
     <td width="50%" valign="top">
       <h3>Software &amp; Web Development</h3>
       <ul>
-        <li>Programming fundamentals, problem solving, and application development.</li>
-        <li>Responsive websites and clear interfaces using HTML, CSS, and JavaScript.</li>
-        <li>Web and mobile products connected to databases.</li>
+        <li>Responsive web interfaces connected to services and databases.</li>
+        <li>Practical web and mobile tools for real-world use.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
