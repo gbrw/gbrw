@@ -124,7 +124,3 @@
   <a href="mailto:gaithalrawi99@gmail.com">البريد الإلكتروني</a> &nbsp;·&nbsp;
   <a href="https://github.com/gbrw">GitHub</a>
 </div>
-
-<div align="center">
-  <sub>غيث الراوي · خريج علوم الحاسوب · جامعة الأنبار</sub>
-</div>

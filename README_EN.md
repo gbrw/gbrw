@@ -132,9 +132,3 @@ I build practical web and mobile solutions connected to databases, with clear in
   <a href="mailto:gaithalrawi99@gmail.com"><img src="https://img.shields.io/badge/Email-Write%20to%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/gbrw"><img src="https://img.shields.io/badge/GitHub-gbrw-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
 </div>
-
-<div align="center">
-  <sub>Ghaith Alrawi · Computer Science Graduate · University of Anbar</sub>
-</div>
-
-
